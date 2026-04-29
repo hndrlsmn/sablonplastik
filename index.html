@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sablon Plastik Pro - Cetak Kemasan Custom Jakarta</title>
+    <meta name="description" content="Jasa sablon plastik kemasan custom UMKM. Harga mulai Rp300/pcs. Free desain!">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary: #25D366;
+            --primary-dark: #128C7E;
+            --dark: #1a1a1a;
+            --light-green: #dcf8c6;
+            --white: #ffffff;
+            --gray: #666;
+        }
+
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Poppins', sans-serif; background: var(--white); color: var(--dark); line-height: 1.6; }
+
+        /* NAVBAR */
+        .navbar {
+            position: fixed; top: 0; width: 100%; background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px); z-index: 1000; padding: 15px 0;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+        }
+        .nav-container { max-width: 1200px; margin: 0 auto; padding: 0 20px; display: flex; justify-content: space-between; align-items: center; }
+        .logo-text { font-size: 22px; font-weight: 900; text-decoration: none; color: var(--dark); }
+        .logo-text span { color: var(--primary); }
+        
+        .nav-menu { display: flex; list-style: none; gap: 30px; }
+        .nav-link { text-decoration: none; color: var(--dark); font-weight: 600; font-size: 14px; transition: 0.3s; }
+        .nav-link:hover { color: var(--primary); }
+
+        /* HERO */
+        .hero { 
+            padding: 150px 20px 80px; 
+            background: linear-gradient(135deg, #f0fff4 0%, var(--white) 100%); 
+            text-align: center;
+        }
+        .hero-title { font-size: 48px; font-weight: 900; line-height: 1.2; margin-bottom: 20px; }
+        .hero-title span { color: var(--primary); }
+        .hero-subtitle { font-size: 18px; color: var(--gray); margin-bottom: 30px; max-width: 700px; margin-inline: auto; }
+
+        /* PRICING & CARDS */
+        .section { padding: 80px 20px; max-width: 1200px; margin: 0 auto; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        
+        .card { 
+            background: white; padding: 40px; border-radius: 20px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05); border: 2px solid #eee; 
+            text-align: center; transition: 0.3s;
+        }
+        .card:hover { border-color: var(--primary); transform: translateY(-10px); }
+        .price { font-size: 40px; font-weight: 900; color: var(--dark); margin: 20px 0; }
+        .price span { font-size: 16px; color: var(--gray); }
+
+        /* FORM ORDER */
+        .order-container { background: var(--light-green); padding: 50px; border-radius: 30px; max-width: 600px; margin: 0 auto; }
+        .form-group { margin-bottom: 15px; text-align: left; }
+        .form-group label { display: block; font-weight: 700; margin-bottom: 5px; }
+        .form-group input, .form-group select, .form-group textarea { 
+            width: 100%; padding: 12px; border: 2px solid white; border-radius: 10px; font-family: inherit;
+        }
+        
+        .btn-wa { 
+            background: var(--primary); color: white; padding: 15px 30px; 
+            border-radius: 50px; text-decoration: none; font-weight: 700; 
+            display: inline-flex; align-items: center; gap: 10px; border: none; cursor: pointer; width: 100%; justify-content: center;
+        }
+
+        @media (max-width: 768px) {
+            .hero-title { font-size: 32px; }
+            .nav-menu { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo-text">PLASTIK<span>PRO</span></a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#harga" class="nav-link">Harga</a></li>
+                <li><a href="#order" class="nav-link">Pesan</a></li>
+            </ul>
+            <a href="#order" class="btn-wa" style="padding: 10px 20px; width: auto; font-size: 12px;">HUBUNGI KAMI</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-title">Solusi Kemasan <span>UMKM</span><br>Cetak Sablon Berkualitas</div>
+        <p class="hero-subtitle">Bikin produkmu naik kelas dengan kemasan custom. Proses cepat, hasil tajam, harga bersahabat.</p>
+        <div style="display:flex; gap:10px; justify-content:center;">
+            <a href="#harga" class="btn-wa" style="background:var(--dark)">Lihat Katalog</a>
+            <a href="#order" class="btn-wa">Order via WA</a>
+        </div>
+    </section>
+
+    <section class="section" id="harga">
+        <h2 style="text-align:center; margin-bottom:40px; font-weight:900;">Daftar Harga Sablon</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Plastik HD</h3>
+                <p>Cocok untuk baju/fashion</p>
+                <div class="price">300 <span>/pcs</span></div>
+                <ul style="list-style:none; margin-bottom:20px; color:var(--gray)">
+                    <li>Min. 500 pcs</li>
+                    <li>Free Desain</li>
+                    <li>Sablon 1 Sisi</li>
+                </ul>
+                <a href="#order" class="btn-wa">Pilih Paket</a>
+            </div>
+            <div class="card" style="border-color: var(--primary);">
+                <h3>Standing Pouch</h3>
+                <p>Snack & Makanan Kering</p>
+                <div class="price">850 <span>/pcs</span></div>
+                <ul style="list-style:none; margin-bottom:20px; color:var(--gray)">
+                    <li>Bahan Tebal Premium</li>
+                    <li>Free Desain</li>
+                    <li>Anti Bocor</li>
+                </ul>
+                <a href="#order" class="btn-wa">Pilih Paket</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="order">
+        <div class="order-container">
+            <h2 style="text-align:center; margin-bottom:20px;">Formulir Pemesanan</h2>
+            <form id="waForm">
+                <div class="form-group">
+                    <label>Nama Lengkap</label>
+                    <input type="text" id="nama" placeholder="Contoh: Budi Darmawan" required>
+                </div>
+                <div class="form-group">
+                    <label>Jenis Plastik</label>
+                    <select id="produk">
+                        <option value="Plastik HD">Plastik HD (Fashion)</option>
+                        <option value="Standing Pouch">Standing Pouch (Snack)</option>
+                        <option value="Stiker">Stiker Kemasan</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Jumlah Order (Pcs)</label>
+                    <input type="number" id="jumlah" placeholder="Minimal 500" required>
+                </div>
+                <button type="submit" class="btn-wa">
+                    <i class="fab fa-whatsapp"></i> KIRIM KE WHATSAPP
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer style="padding: 40px; text-align: center; border-top: 1px solid #eee;">
+        <p>&copy; 2026 <strong>PlastikPro Sablon</strong>. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // SCRIPT KIRIM DATA KE WHATSAPP
+        document.getElementById('waForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const nama = document.getElementById('nama').value;
+            const produk = document.getElementById('produk').value;
+            const jumlah = document.getElementById('jumlah').value;
+            
+            // Masukkan Nomor WhatsApp Ketua di sini (Awali dengan 62)
+            const nomorAdmin = "6281293108522"; 
+            
+            const teks = `Halo Admin PlastikPro,\n\nSaya ingin order sablon:\n*Nama:* ${nama}\n*Produk:* ${produk}\n*Jumlah:* ${jumlah} pcs\n\nMohon dibantu proses desainnya ya!`;
+            
+            const url = `https://wa.me/${nomorAdmin}?text=${encodeURIComponent(teks)}`;
+            
+            window.open(url, '_blank');
+        });
+    </script>
+
+</body>
+</html>
